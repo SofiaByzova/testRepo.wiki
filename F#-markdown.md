@@ -1,4 +1,3 @@
-
 ```fsharp
 let bNow' = "1"
 [<EntryPoint>]
